@@ -1,0 +1,70 @@
+.tx-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border-right: 3px solid;
+  transition: background 0.15s;
+}
+
+.tx-item:hover { background: #f1f3f4; }
+
+.tx-item--plus  { border-color: #2e7d32; }
+.tx-item--minus { border-color: #c62828; }
+
+.tx-item__name {
+  font-size: 14px;
+  color: #1a1a1a;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tx-item__right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+.tx-item__amount {
+  font-size: 14px;
+  font-weight: 600;
+  min-width: 80px;
+  text-align: right;
+}
+
+.tx-item__amount--plus  { color: #2e7d32; }
+.tx-item__amount--minus { color: #c62828; }
+
+.tx-item__btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1;
+  transition: background 0.15s, color 0.15s;
+}
+
+.tx-item__btn--edit {
+  color: #666;
+}
+.tx-item__btn--edit:hover {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.tx-item__btn--delete {
+  color: #999;
+}
+.tx-item__btn--delete:hover {
+  background: #ffebee;
+  color: #c62828;
+}

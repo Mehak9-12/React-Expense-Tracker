@@ -1,0 +1,27 @@
+.tx-list__title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+}
+
+.tx-list__ul {
+  list-style: none;
+  max-height: 320px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-right: 2px;
+}
+
+.tx-list__ul::-webkit-scrollbar { width: 4px; }
+.tx-list__ul::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 4px; }
+.tx-list__ul::-webkit-scrollbar-thumb { background: #ccc; border-radius: 4px; }
+
+.tx-list__empty {
+  text-align: center;
+  color: #aaa;
+  font-size: 13px;
+  padding: 24px 0;
+}

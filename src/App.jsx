@@ -1,21 +1,26 @@
 import React from 'react';
 import { GlobalProvider } from './context/globalState';
-import { Summary } from './components/Summary';
-// import { TransactionList } from './components/transactionList';
-// import { TransactionForm } from './components/transactionForm';
+import { Summary }         from './components/Summary';
+import { TransactionList } from './components/transactionList';
+import { TransactionForm } from './components/transactionForm';
+import './App.css';
 
 function App() {
   return (
     <GlobalProvider>
-      <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4">
-        <div className="w-full max-w-5xl bg-white rounded-[3rem] shadow-2xl p-6 md:p-12">
-          <h2 className="text-3xl font-black text-center mb-10 text-gray-800">Expense Tracker</h2>
-          
+      <div className="app">
+        <div className="app__container">
+          <h2 className="app__heading">Expense Tracker</h2>
+
           <Summary />
-          
-          <div className="flex flex-col md:flex-row gap-12">
-            {/* <TransactionList />
-            <TransactionForm /> */}
+
+          <div className="app__grid">
+            <div className="app__left">
+              <TransactionList />
+            </div>
+            <div className="app__right">
+              <TransactionForm />
+            </div>
           </div>
         </div>
       </div>
